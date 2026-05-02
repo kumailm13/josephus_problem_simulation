@@ -1,0 +1,8 @@
+# depslib dependency file v1.0
+1729744606 source:c:\users\kumail\onedrive\desktop\josephus_server.cpp\main.cpp
+	<iostream>
+	<winsock2.h>
+	<string>
+	<sstream>
+	<vector>
+
